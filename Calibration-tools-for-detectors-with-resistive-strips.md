@@ -1,1 +1,1 @@
-Placeholder page for the SX3 type dectors calibrations using the interated GUI
+Placeholder page for the SX3 type dectors calibrations using the integrated GUI
