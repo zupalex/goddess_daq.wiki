@@ -3,7 +3,7 @@
 
 # Merging and Sorting
 - [Merging](https://github.com/zupalex/goddess_daq/wiki/Merging-data-with-goddess_Daq)
-- Sorting
+- [Sorting](https://github.com/zupalex/goddess_daq/wiki/Sorting-data-with-goddess_daq)
 
 # The User Filters
  
