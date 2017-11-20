@@ -1,0 +1,1 @@
+Placeholder for the energy calibration of resistive strips
