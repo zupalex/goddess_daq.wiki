@@ -1,0 +1,1 @@
+Placeholder for position calibration of resistive strips
