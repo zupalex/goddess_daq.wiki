@@ -1,9 +1,9 @@
 Overview  
-Merging and Sorting  
+Merging and Sorting
 - Merging
 - Sorting  
 The User Filters  
-Tools  
+Tools
 - Resistive Strips
   - Energy calibrations
   - Position calibrations
