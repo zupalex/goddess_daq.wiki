@@ -4,7 +4,7 @@ Experiments conducted using such experimental setup involve different acquisitio
 
 # GODDESS_DAQ analysis suite contents:
 - A program to merge the data from Gammasphere and ORRUBA into a single binary file where the events are sorted by increasing value of timestamp.
-- A program to sort the data into ROOT trees, effectively allowing the user to transform an unreadable binary file into a human-readable data tree structure.
+- [A program to sort the data ](https://github.com/zupalex/goddess_daq/wiki/Sorting-data-with-goddess_daq) the data into ROOT trees, effectively allowing the user to transform an unreadable binary file into a human-readable data tree structure.
 - Tools using the ROOT libraries to make the calibration process of the detectors more streamlined.
 
 #### More informations:
