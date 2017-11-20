@@ -10,4 +10,4 @@
 # Tools
 - [Resistive Strips](https://github.com/zupalex/goddess_daq/wiki/Calibration-tools-for-detectors-with-resistive-strips)
   - [Energy calibration](https://github.com/zupalex/goddess_daq/wiki/Energy-calibration-of-resistive-strips)
-  - Position calibrations
+  - [Position calibration](https://github.com/zupalex/goddess_daq/wiki/Position-calibration-of-resistive-strips)
