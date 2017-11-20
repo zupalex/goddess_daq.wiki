@@ -8,6 +8,6 @@
 # The User Filters
  
 # Tools
-- Resistive Strips
+- [Resistive Strips](https://github.com/zupalex/goddess_daq/wiki/Calibration-tools-for-detectors-with-resistive-strips)
   - Energy calibrations
   - Position calibrations
